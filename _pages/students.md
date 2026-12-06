@@ -12,9 +12,6 @@ navigation_weight: 40
   <h4>PhD Students</h4>
   <ul>
         <li>
-            <a href="https://tsagkas.github.io/"  target="_blank"><strong>Nikolas Tsagkas</strong></a>. Fall 2022 - present
-        </li>
-        <li>
             <a href="https://christopherlu.github.io/"  target="_blank"><strong>Luchen Li</strong></a>. Fall 2023 - present (Co-supervised with Thomas George Thuruthel)
         </li>
         <li>
@@ -31,6 +28,9 @@ navigation_weight: 40
         </li>
         <li>
             <strong>Shikai Geng</strong>. Fall 2025 - present
+        </li>
+        <li>
+            <strong>Sophia Zhuge</strong>. Fall 2026 - present
         </li>
   </ul>
 </section>
