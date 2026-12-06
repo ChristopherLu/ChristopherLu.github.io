@@ -20,11 +20,11 @@ navigation_weight: 10
 
 I am an Associate Professor in Robotics and AI at the Department of Computer Science, University College London (UCL). I am directing the [RoMA lab](https://christopherlu.github.io/group_website/) (Robotics and Multimodal AI laboratory), and our research centers on **Scaling Foundation Models for Embodied AI**, leveraging recent advancements in AI and machine learning to adapt foundation models for real-world applications. These models offer unparalleled context-awareness in a zero-shot manner, enabling intelligent behavior without task-specific training. My work addresses the significant challenges of deploying these foundation models in diverse and unpredictable environments, focusing on three key areas:
 
-1. **Generalization Across Modalities** – Ensuring robust performance of AI models across various sensors used by different agents.
+1. **Generalisation in the Wild** – Robust perception and policies across sensors and tasks, with transfer to unfamiliar environments.
 
-2. **Computational Efficiency** – Optimizing foundation models to run effectively on limited hardware resources.
+2. **Efficiency for the Runtime** – Efficient model inference on limited hardware, with shorter delays between observation and action.
 
-3. **Human-Machine Interaction** – Facilitating seamless and intuitive interactions between AI systems, human users, and other machines.
+3. **Trustworthy Robot Actions** – Grounding model decisions in precise control, using feedback to improve reliability.
 
 At the core of my research is the mission to enable embodied AI systems to operate reliably in real-world settings. Discover more about my research projects on my [research page](https://christopherlu.github.io/research/).
 
