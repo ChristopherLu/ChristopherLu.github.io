@@ -5,6 +5,8 @@
       <table class="table table-sm table-borderless">
       {% assign news = site.news | reverse %}
       {% for item in news limit: site.news_limit %}
+        {% assign news_year = item.date | date: "%Y" | plus: 0 %}
+        {% if news_year < 2026 %}{% continue %}{% endif %}
         <tr>
           <th scope="row">{{ item.date | date: "%b %-d, %Y" }}</th>
           <td>
