@@ -210,7 +210,7 @@ scholar:
 # -----------------------------------------------------------------------------
 
 imagemagick:
-  enabled: true
+  enabled: false  # the deploy runner has no ImageMagick, so resized copies were never built
   widths:
     - 480
     - 800

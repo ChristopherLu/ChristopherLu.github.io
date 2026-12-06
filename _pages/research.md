@@ -12,7 +12,7 @@ navigation_weight: 15
 
 <div class="row justify-content-sm-center">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/scale_foundation_models.png" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/scale_foundation_models.webp" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -24,7 +24,7 @@ Research Output: [<a href="https://arxiv.org/abs/2403.04908">ECCV'24a</a>],[<a h
 
 <div class="row justify-content-sm-center">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/av.png" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/av.webp" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -37,7 +37,7 @@ Research Output: [<a href="https://arxiv.org/abs/2405.14014">NeurIPS'2024</a>], 
 
 <div class="row justify-content-sm-center">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/ips.png" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/ips.webp" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -51,7 +51,7 @@ Research Output: [<a href="https://arxiv.org/abs/2403.09871">SenSys’25</a>], [
 
 <div class="row justify-content-sm-center">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/firefighters.png" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/firefighters.webp" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <!-- <div class="caption">
@@ -78,7 +78,7 @@ Media Exposure: [BBC News](https://www.bbc.co.uk/news/av/uk-scotland-63075749), 
 
 <div class="row justify-content-sm-center">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/human_id.png" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/human_id.webp" title="Example Submodular Settings" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
